@@ -1,4 +1,4 @@
-# ConfKit [![LICENSE](https://img.shields.io/github/license/mashape/apistatus.svg)](LICENSE.TXT) [![Build](https://github.com/huoshan12345/ConfKit/actions/workflows/build.yml/badge.svg)](https://github.com/huoshan12345/ConfKit/actions/workflows/build.yml)
+# ConfKit [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE.TXT) [![Build](https://github.com/huoshan12345/ConfKit/actions/workflows/build.yml/badge.svg)](https://github.com/huoshan12345/ConfKit/actions/workflows/build.yml)
 
 ConfKit is a lightweight and extensible .NET library for parsing and generating multiple configuration formats, including **INI** and **UCI (OpenWrt Unified Configuration Interface)**.
 
@@ -166,7 +166,7 @@ var result = json.Deserialize<MyConfig>(options);
 
 ## License
 
-MIT License
+MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE.TXT](LICENSE.TXT) for details.
 
 ## Contributing
 
